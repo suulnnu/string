@@ -1,0 +1,12 @@
+def kk(nums):
+    k=[]
+    s=""
+    for Num in Nums:
+        s+=str(Num)
+    i=int(s)+1
+    z=str(i)
+    for ch in z:
+        k.append(int(ch))
+    print(k)
+Nums=[9,9,9]
+kk(Nums)
